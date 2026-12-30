@@ -7,7 +7,7 @@
 * [Creator](#creator)
 
 ## General info
-This project is a text adventure written in java.\
+This project is a simple web browser\
 The urls that can be entered into this app must be in the format http://\<address\>
 
 ## Setup
